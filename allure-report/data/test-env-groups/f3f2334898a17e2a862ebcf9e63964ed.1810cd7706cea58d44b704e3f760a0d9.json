@@ -1,0 +1,1 @@
+{"id":"f3f2334898a17e2a862ebcf9e63964ed.1810cd7706cea58d44b704e3f760a0d9","fullName":"tests.test_glucose_display.TestGlucoseDisplay#test_glucose_value_and_label_match_sent_value","name":"Дашборд показывает глюкозу 9.9 и подпись Норма","status":"passed","testResultsByEnv":{"default":"cfedcabcc0edd856955bed9d12f545aa"}}

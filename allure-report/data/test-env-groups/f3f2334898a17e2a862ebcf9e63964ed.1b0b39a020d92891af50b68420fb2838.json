@@ -1,0 +1,1 @@
+{"id":"f3f2334898a17e2a862ebcf9e63964ed.1b0b39a020d92891af50b68420fb2838","fullName":"tests.test_glucose_display.TestGlucoseDisplay#test_glucose_value_and_label_match_sent_value","name":"Дашборд показывает глюкозу 0.0 и подпись Низкий","status":"passed","testResultsByEnv":{"default":"80273b556728e16de98bb48b2e9b7d72"}}

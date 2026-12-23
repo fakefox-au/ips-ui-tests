@@ -1,0 +1,1 @@
+{"id":"f3f2334898a17e2a862ebcf9e63964ed.f5676b17927f908b9bff3baf83cecbd0","fullName":"tests.test_glucose_display.TestGlucoseDisplay#test_glucose_value_and_label_match_sent_value","name":"Дашборд показывает глюкозу 10.1 и подпись Высокий","status":"passed","testResultsByEnv":{"default":"d8179c7cd5c03bbe83b6f813248a7a0a"}}

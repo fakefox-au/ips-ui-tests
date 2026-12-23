@@ -1,0 +1,1 @@
+{"id":"4f8cdc75ba87ad19c71f9eacd74ec898.3708e708e1f6a2e31f4151f540dd4c37","fullName":"tests.test_alerts_counter.TestAlertsCounter#test_alerts_counter_increases_by_one","name":"Счетчик тревог увеличивается на 1 при глюкозе 4.5","status":"passed","testResultsByEnv":{"default":"3e1591c6935c6c5acbf01687682458ba"}}

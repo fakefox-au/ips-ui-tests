@@ -1,0 +1,1 @@
+{"id":"36cf6d2c6619b0fefca497d35a9c56da.96bf44c11334212eb77d7963ea549ccc","fullName":"tests.test_glucose_display.TestGlucoseDisplay#test_devpanel_rejects_invalid_input","name":"Devpanel отклоняет некорректное значение глюкозы 'abc'","status":"passed","testResultsByEnv":{"default":"66b770d195a451893d2f002ad833f57d"}}
