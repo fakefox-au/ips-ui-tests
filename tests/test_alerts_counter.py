@@ -41,11 +41,8 @@ class TestAlertsCounter:
         pump_id: str,
         glucose_value: float,
     ):
-        with allure.step("Читаем исходное значение счетчика тревог"):
-            initial_count = api_client.get_status(pump_id)["alerts_count"]
-
-        with allure.step(f"Отправляем глюкозу {glucose_value} через Devpanel"):
-            dashboard.send_glucose(glucose_value)
+        initial_count = api_client.get_status(pump_id)["alerts_count"]
+        dashboard.send_glucose(glucose_value)
 
         expected_count = initial_count + 1
 
@@ -67,11 +64,8 @@ class TestAlertsCounter:
         api_client: PumpsClient,
         pump_id: str,
     ):
-        with allure.step("Читаем исходное значение счетчика тревог"):
-            initial_count = api_client.get_status(pump_id)["alerts_count"]
-
-        with allure.step(f"Отправляем нормальную глюкозу {GLUCOSE_TYPICAL_NORMAL} через Devpanel"):
-            dashboard.send_glucose(GLUCOSE_TYPICAL_NORMAL)
+        initial_count = api_client.get_status(pump_id)["alerts_count"]
+        dashboard.send_glucose(GLUCOSE_TYPICAL_NORMAL)
 
         with allure.step("Проверяем, что дашборд обновил значение глюкозы"):
             dashboard.expect_glucose_value(
