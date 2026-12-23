@@ -2,8 +2,8 @@ import allure
 from playwright.sync_api import Page, expect
 
 from src.constants import (
-    DEVPANEL_SUCCESS_MESSAGE,
     DASHBOARD_URL,
+    DEVPANEL_SUCCESS_MESSAGE,
     NO_GLUCOSE_DISPLAY,
     UI_UPDATE_TIMEOUT_MS,
 )
