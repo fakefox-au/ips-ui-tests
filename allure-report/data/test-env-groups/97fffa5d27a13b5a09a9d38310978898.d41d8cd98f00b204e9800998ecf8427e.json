@@ -1,0 +1,1 @@
+{"id":"97fffa5d27a13b5a09a9d38310978898.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.test_glucose_display.TestGlucoseDisplay#test_uint64_plus_one_is_rounded_to_uint64_max","name":"Значение 2^64 + 1 округляется до 2^64 на дашборде","status":"passed","testResultsByEnv":{"default":"d217c1b7ac71b0916da06b81731e2300"}}

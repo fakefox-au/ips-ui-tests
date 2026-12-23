@@ -1,0 +1,1 @@
+{"id":"8ac22425f768f155c838bb0e7667eeeb.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.test_alerts_counter.TestAlertsCounter#test_normal_glucose_does_not_change_alerts_counter","name":"Счетчик тревог не меняется при нормальной глюкозе","status":"passed","testResultsByEnv":{"default":"cec15311eaa96a8814a82a9fab62aa64"}}
